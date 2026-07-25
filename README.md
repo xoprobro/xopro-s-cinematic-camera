@@ -1,7 +1,6 @@
-# Cinematic Camera for GMod
+# Cinematic Camera for GMod (WIP)
 
-This is my first ever GMod addon so go easy on me. It's a free cam you can use to fly around and film cool shots without messing up your actual movement or aim. I made this because I wanted to film some machinima style stuff and got tired of the camera messing with my WASD and shooting.
-
+This is my first ever addon so go easy on me. It's a free cam you can use to fly around and film cool shots without messing up your actual movement or aim.
 ## What it can do
 
 You can fly the camera around with the arrow keys and hold Alt to look around instead of move. There's also a bunch of different camera modes you can switch between like Top-Down, Shoulder, Chase, Crane, Orbit, and even a Dolly Zoom one that does that trippy vertigo zoom thing from movies. There's a Drone mode too, a low angle Hero cam, and a Side-Scroller mode if you want it to look like a 2D game.
